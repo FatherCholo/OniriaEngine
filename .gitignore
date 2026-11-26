@@ -1,0 +1,11 @@
+# Ejecutables
+*.exe
+*.o
+
+# Librerias y binarios compilados
+lib/
+include/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
